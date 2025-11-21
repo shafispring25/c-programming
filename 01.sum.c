@@ -1,11 +1,12 @@
 #include<stdio.h>
 int main ()
 {
-int a,b;
+
+int m,n;
 float sum;
-scanf("%d%d",&a,&b);
-sum=a+b;
+scanf("%d%d",&m,&n);
+sum=m+n;
 printf("%f",sum);
 return 0;
-}
 
+}
